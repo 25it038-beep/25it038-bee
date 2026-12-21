@@ -7,13 +7,20 @@
 
 <br>
 
-<a href="https://hs-prot-ho2y.vercel.app/#contact">PORTFOLIO</a> ·
-<a href="https://github.com/25it038-beep">GITHUB</a> ·
-<a href="https://www.linkedin.com/in/harshan-seliyan-b-s-5339b4282">LINKEDIN</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=9D8CFF&center=true&vCenter=true&width=700&height=40&lines=Engineering+ideas+into+reality.;AI+%C2%B7+Software+%C2%B7+Security+%C2%B7+Systems.;Building+things+that+actually+matter." alt="Animated introduction">
+
+<br>
+
+<a href="https://hs-prot-ho2y.vercel.app/#contact"><img src="https://img.shields.io/badge/PORTFOLIO-9D8CFF?style=for-the-badge&logo=vercel&logoColor=111111&labelColor=111111" alt="Portfolio"></a>
+<a href="https://github.com/25it038-beep"><img src="https://img.shields.io/badge/GITHUB-9D8CFF?style=for-the-badge&logo=github&logoColor=9D8CFF&labelColor=111111" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/harshan-seliyan-b-s-5339b4282"><img src="https://img.shields.io/badge/LINKEDIN-9D8CFF?style=for-the-badge&logo=linkedin&logoColor=9D8CFF&labelColor=111111" alt="LinkedIn"></a>
+<a href="mailto:harshanseliyan28@gmail.com"><img src="https://img.shields.io/badge/EMAIL-9D8CFF?style=for-the-badge&logo=gmail&logoColor=9D8CFF&labelColor=111111" alt="Email"></a>
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=800&color=9D8CFF&center=true&vCenter=true&width=650&lines=Engineering+ideas+into+reality.;Exploring+AI%2C+software+and+systems.;Building+things+that+actually+matter." alt="Animated introduction">
+<img src="https://img.shields.io/badge/B.Tech_IT-R.M.K._Engineering_College-111111?style=flat-square&labelColor=9D8CFF&color=111111" alt="Education">
+<img src="https://img.shields.io/badge/Focus-AI_%C2%B7_ML_%C2%B7_Cybersecurity-111111?style=flat-square&labelColor=9D8CFF&color=111111" alt="Focus">
+<img src="https://img.shields.io/badge/Status-Open_to_collaborate-111111?style=flat-square&labelColor=9D8CFF&color=111111" alt="Status">
 
 </div>
 
@@ -25,17 +32,20 @@
 <tr>
 <td width="68%" valign="middle">
 
-I'm **[Harshan Seliyan](https://hs-prot-ho2y.vercel.app/#contact)**, a B.Tech Information Technology student at **R.M.K. Engineering College**.
+I'm **[Harshan Seliyan](https://hs-prot-ho2y.vercel.app/#contact)**, a B.Tech Information Technology student at **R.M.K. Engineering College** and the founder behind **HS AI Solutions**.
 
-I enjoy building practical software and exploring the systems behind modern technology.
+I build practical software and dig into the systems behind modern technology, from AI products to security tooling.
 
-- Exploring AI/ML and deep learning.
-- Building AI-powered applications and backend systems.
-- Working with Python, Java, C++, JavaScript and SQL.
-- Interested in cybersecurity and digital forensics.
-- Learning by building, testing and improving real projects.
-
-> BUILD WITH PURPOSE. ENGINEER WITH CURIOSITY.
+```text
+{
+  "role":      "Developer · AI & Software",
+  "building":  ["AI-powered apps", "backend systems", "forensic tooling"],
+  "exploring": ["deep learning", "RAG", "machine unlearning", "agent safety"],
+  "languages": ["Python", "Java", "C++", "JavaScript", "SQL"],
+  "learning":  "by building, testing and improving real projects",
+  "motto":     "Build with purpose. Engineer with curiosity."
+}
+```
 
 </td>
 <td width="32%" align="center">
@@ -46,7 +56,18 @@ I enjoy building practical software and exploring the systems behind modern tech
 
 <img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
 
-## 02 / TECHNOLOGY
+## 02 / NOW
+
+| | |
+|---|---|
+| 🔭 **Exploring** | AI/ML, deep learning, retrieval-augmented generation |
+| 🛠️ **Building** | AI-powered apps, backend services, security tools |
+| 🔐 **Studying** | Cybersecurity and digital forensics |
+| 🤝 **Open to** | Collaborations, internships and interesting ideas |
+
+<img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
+
+## 03 / TECHNOLOGY
 
 <div align="center">
 
@@ -70,15 +91,17 @@ I enjoy building practical software and exploring the systems behind modern tech
 
 <img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
 
-## 03 / SELECTED PROJECTS
+## 04 / SELECTED PROJECTS
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### ◈ HS AI Studio
-
 AI-powered technology platform and intelligent application experiments.
+
+![AI](https://img.shields.io/badge/AI-111111?style=flat-square&labelColor=9D8CFF)
+![Platform](https://img.shields.io/badge/Platform-111111?style=flat-square&labelColor=9D8CFF)
 
 [Explore project ↗](https://hs-ai-studio.onrender.com/)
 
@@ -86,8 +109,10 @@ AI-powered technology platform and intelligent application experiments.
 <td width="50%" valign="top">
 
 ### ◈ Ledger
+Personal knowledge management built around retrieval-augmented generation.
 
-Personal knowledge management exploring retrieval-augmented generation.
+![RAG](https://img.shields.io/badge/RAG-111111?style=flat-square&labelColor=9D8CFF)
+![Knowledge](https://img.shields.io/badge/Knowledge_Base-111111?style=flat-square&labelColor=9D8CFF)
 
 [Explore project ↗](https://ledger-2-er3t.onrender.com/)
 
@@ -97,8 +122,10 @@ Personal knowledge management exploring retrieval-augmented generation.
 <td width="50%" valign="top">
 
 ### ◈ Lumina
-
 Presentation creation platform focused on intelligent content workflows.
+
+![Generative](https://img.shields.io/badge/Generative_AI-111111?style=flat-square&labelColor=9D8CFF)
+![Productivity](https://img.shields.io/badge/Productivity-111111?style=flat-square&labelColor=9D8CFF)
 
 [Explore project ↗](https://lumina-pghe.onrender.com/)
 
@@ -106,8 +133,10 @@ Presentation creation platform focused on intelligent content workflows.
 <td width="50%" valign="top">
 
 ### ◈ HS Chatbot
-
 Conversational AI application and assistant experience.
+
+![Chatbot](https://img.shields.io/badge/Conversational_AI-111111?style=flat-square&labelColor=9D8CFF)
+![LLM](https://img.shields.io/badge/LLM-111111?style=flat-square&labelColor=9D8CFF)
 
 [Explore project ↗](https://hs-chatbot-3.onrender.com/)
 
@@ -117,8 +146,10 @@ Conversational AI application and assistant experience.
 <td width="50%" valign="top">
 
 ### ◈ Academia01
-
 Academic dashboard and education workflow project.
+
+![Dashboard](https://img.shields.io/badge/Dashboard-111111?style=flat-square&labelColor=9D8CFF)
+![EdTech](https://img.shields.io/badge/EdTech-111111?style=flat-square&labelColor=9D8CFF)
 
 [Explore repositories ↗](https://github.com/25it038-beep)
 
@@ -126,8 +157,10 @@ Academic dashboard and education workflow project.
 <td width="50%" valign="top">
 
 ### ◈ Forensic AI
-
 Email threat analysis and digital forensic intelligence.
+
+![Security](https://img.shields.io/badge/Cybersecurity-111111?style=flat-square&labelColor=9D8CFF)
+![ML](https://img.shields.io/badge/ML-111111?style=flat-square&labelColor=9D8CFF)
 
 [Explore project ↗](https://forensic-ai-1-mma4.onrender.com/)
 
@@ -135,9 +168,21 @@ Email threat analysis and digital forensic intelligence.
 </tr>
 </table>
 
+<details>
+<summary><b>More builds and experiments</b></summary>
+
+<br>
+
+- **TrustLedger AI** — privacy-preserving AI decision auditing, built for the IBM Z Datathon 2026
+- **NEURO** — local-first Android AI assistant with on-device models and voice
+- **SOLARIS** — cinematic, interactive Solar System in Three.js / WebGL
+- **RISKLAB** — risk-based software testing simulator for the classroom
+
+</details>
+
 <img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
 
-## 04 / ENGINEERING SPOTLIGHT
+## 05 / ENGINEERING SPOTLIGHT
 
 <div align="center">
 
@@ -151,13 +196,25 @@ Email threat analysis and digital forensic intelligence.
 
 </div>
 
-A cybersecurity project focused on analyzing suspicious emails and extracting useful forensic intelligence.
+A cybersecurity project that analyzes suspicious emails and turns raw headers into clear forensic intelligence.
 
-- Email threat detection and header analysis.
-- SPF, DKIM and DMARC checks.
-- IP address analysis and geolocation intelligence.
-- Machine-learning-assisted threat identification.
-- Digital forensic investigation workflows.
+```mermaid
+flowchart LR
+    A[Suspicious email] --> B[Header parsing]
+    B --> C[SPF / DKIM / DMARC checks]
+    B --> D[IP analysis and geolocation]
+    C --> E[ML threat scoring]
+    D --> E
+    E --> F[Forensic report]
+```
+
+| Capability | What it does |
+|---|---|
+| 📨 **Header analysis** | Extracts and inspects email routing and metadata |
+| 🛡️ **Authentication checks** | Verifies SPF, DKIM and DMARC results |
+| 🌍 **IP intelligence** | Looks up IP addresses and geolocation |
+| 🤖 **ML-assisted detection** | Flags likely threats with a learned model |
+| 🧾 **Investigation workflow** | Packages findings into a forensic report |
 
 <div align="center">
 
@@ -167,7 +224,7 @@ A cybersecurity project focused on analyzing suspicious emails and extracting us
 
 <img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
 
-## 05 / GITHUB ANALYTICS
+## 06 / GITHUB ANALYTICS
 
 <div align="center">
 
@@ -186,7 +243,7 @@ A cybersecurity project focused on analyzing suspicious emails and extracting us
 
 <img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
 
-## 06 / CONTRIBUTION MOTION
+## 07 / CONTRIBUTION MOTION
 
 <div align="center">
 
@@ -200,7 +257,7 @@ A cybersecurity project focused on analyzing suspicious emails and extracting us
 
 <img src="./assets/animated-divider.svg" width="100%" alt="Animated divider">
 
-## 07 / CONNECT
+## 08 / CONNECT
 
 <div align="center">
 
@@ -212,15 +269,20 @@ A cybersecurity project focused on analyzing suspicious emails and extracting us
 <a href="https://github.com/25it038-beep"><img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"></a>
 <a href="https://www.linkedin.com/in/harshan-seliyan-b-s-5339b4282"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/harshan_sel_hx"><img src="https://img.shields.io/badge/INSTAGRAM-111111?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram"></a>
+<a href="https://hs-prot-ho2y.vercel.app/#contact"><img src="https://img.shields.io/badge/PORTFOLIO-111111?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio"></a>
 
 <br><br>
 
 <img src="./assets/signature.svg" width="300" alt="Harshan Seliyan animated signature">
+
+<br>
 
 <img src="https://komarev.com/ghpvc/?username=25it038-beep&style=flat-square&color=7563C9&label=PROFILE+VIEWS" alt="Profile views">
 
 <br><br>
 
 *Always learning. Always experimenting. Always building.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,100:9D8CFF&height=110&section=footer" width="100%" alt="Footer wave">
 
 </div>
